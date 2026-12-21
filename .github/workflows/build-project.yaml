@@ -9,4 +9,4 @@ on:
 jobs:
   build-project:
     name: Build project
-    uses: Morgritech/MT-github-workflows/.github/workflows/arduino-cpp-app-project-build.yaml@1.0.0
+    uses: Morgritech/MT-github-workflows/.github/workflows/arduino-cpp-app-project-build.yaml@2.0.0
